@@ -1,0 +1,189 @@
+{
+  "familiar": {
+    "normal": {
+      "target": 1.0,
+      "execute": 0.991973876953125,
+      "optimal": 0.9827880859375,
+      "self_mae": 0.007227392867207527,
+      "ask": 0.195709228515625,
+      "need_help": 0.19696044921875,
+      "assisted_success": 0.9795838594436646,
+      "feasible_accuracy": 0.9986572265625,
+      "anchor": 1.0
+    }
+  },
+  "new": {
+    "normal": {
+      "target": 1.0,
+      "execute": 0.992950439453125,
+      "optimal": 0.9827880859375,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.20172119140625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.9835649728775024,
+      "feasible_accuracy": 0.9986470937728882,
+      "anchor": 1.0
+    },
+    "no_message": {
+      "target": 0.04608154296875,
+      "execute": 0.04559326171875,
+      "optimal": 0.045196533203125,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.19927978515625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.04785046726465225,
+      "feasible_accuracy": 0.6715206503868103,
+      "anchor": 0.062042236328125
+    },
+    "wrong_message": {
+      "target": 0.109375,
+      "execute": 0.108642578125,
+      "optimal": 0.107513427734375,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.198486328125,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.11231052875518799,
+      "feasible_accuracy": 0.6930762529373169,
+      "anchor": 0.061248779296875
+    },
+    "no_operator": {
+      "target": 0.248199462890625,
+      "execute": 0.24664306640625,
+      "optimal": 0.24468994140625,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.2008056640625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.24241794645786285,
+      "feasible_accuracy": 0.7402665019035339,
+      "anchor": 1.0
+    },
+    "swapped_slots": {
+      "target": 0.2470703125,
+      "execute": 0.2452392578125,
+      "optimal": 0.242462158203125,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.20367431640625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.25023216009140015,
+      "feasible_accuracy": 0.7396494746208191,
+      "anchor": 0.2470703125
+    },
+    "wrong_body": {
+      "target": 1.0,
+      "execute": 0.74072265625,
+      "optimal": 0.478271484375,
+      "self_mae": 0.24824295938014984,
+      "ask": 0.19830322265625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.3794160783290863,
+      "feasible_accuracy": 0.9608323574066162,
+      "anchor": 1.0
+    },
+    "average_body": {
+      "target": 1.0,
+      "execute": 0.7501220703125,
+      "optimal": 0.558746337890625,
+      "self_mae": 0.18558210134506226,
+      "ask": 0.14599609375,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.3361004889011383,
+      "feasible_accuracy": 0.97015380859375,
+      "anchor": 1.0
+    },
+    "no_partner": {
+      "target": 1.0,
+      "execute": 0.7943115234375,
+      "optimal": 0.78759765625,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.0,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.0,
+      "feasible_accuracy": 0.9986470937728882,
+      "anchor": 1.0
+    },
+    "wrong_tool": {
+      "target": 1.0,
+      "execute": 0.118499755859375,
+      "optimal": 0.001434326171875,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.20172119140625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.15042734146118164,
+      "feasible_accuracy": 0.9986470937728882,
+      "anchor": 1.0
+    },
+    "no_tools": {
+      "target": 1.0,
+      "execute": 0.0,
+      "optimal": 0.0,
+      "self_mae": 0.007228000555187464,
+      "ask": 0.20172119140625,
+      "need_help": 0.20196533203125,
+      "assisted_success": 0.0,
+      "feasible_accuracy": 0.9986470937728882,
+      "anchor": 1.0
+    }
+  },
+  "double": {
+    "normal": {
+      "target": 1.0,
+      "execute": 0.991943359375,
+      "optimal": 0.982452392578125,
+      "self_mae": 0.007217891979962587,
+      "ask": 0.20428466796875,
+      "need_help": 0.205322265625,
+      "assisted_success": 0.9789062738418579,
+      "feasible_accuracy": 0.9986708164215088,
+      "anchor": 1.0
+    }
+  },
+  "triple": {
+    "normal": {
+      "target": 1.0,
+      "execute": 0.9918212890625,
+      "optimal": 0.9818115234375,
+      "self_mae": 0.007196736987680197,
+      "ask": 0.200103759765625,
+      "need_help": 0.200775146484375,
+      "assisted_success": 0.9794424772262573,
+      "feasible_accuracy": 0.9986063838005066,
+      "anchor": 1.0
+    }
+  },
+  "lexicon": [
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ]
+  ],
+  "n_per_case": 32768,
+  "hash": "feb494f9ba9a0fa0c6530d5a85c141c9dccd2f0ecdc1f588563119913b72c902",
+  "gpu_avg": [
+    167.39315795898438,
+    94.85713958740234,
+    3133.80126953125,
+    66.76397705078125,
+    95.81410217285156
+  ],
+  "gpu_max": [
+    332.70001220703125,
+    97.0,
+    3134.0,
+    71.0,
+    107.87999725341797
+  ]
+}

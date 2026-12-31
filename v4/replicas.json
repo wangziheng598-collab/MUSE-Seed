@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 8801,
+    "scramble_first": false,
+    "n": 48,
+    "success": 48,
+    "assists": 12,
+    "reasons": {
+      "正确交付": 48
+    }
+  },
+  {
+    "seed": 603,
+    "scramble_first": false,
+    "n": 48,
+    "success": 48,
+    "assists": 15,
+    "reasons": {
+      "正确交付": 48
+    }
+  },
+  {
+    "seed": 8801,
+    "scramble_first": true,
+    "n": 48,
+    "success": 0,
+    "assists": 0,
+    "reasons": {
+      "交付的物体不符合任务": 48
+    }
+  }
+]
