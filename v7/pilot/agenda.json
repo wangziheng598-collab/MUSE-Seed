@@ -1,0 +1,200 @@
+{
+  "selection": {
+    "first_seed": 7000,
+    "sets": 16,
+    "targets": 64,
+    "summary": {
+      "main_alignment": {
+        "source": 1.0,
+        "source_and_actions": 0.984375,
+        "correspondence": 0.965278,
+        "tests": 5.859375
+      },
+      "pilot_alignment": {
+        "source": 0.984375,
+        "source_and_actions": 0.984375,
+        "correspondence": 0.950645,
+        "tests": 5.859375
+      },
+      "local_alignment": {
+        "source": 0.734375,
+        "source_and_actions": 0.59375,
+        "correspondence": 0.27691,
+        "tests": 5.859375
+      }
+    }
+  },
+  "standard": {
+    "first_seed": 7100,
+    "sets": 48,
+    "targets": 192,
+    "summary": {
+      "main_alignment": {
+        "source": 1.0,
+        "source_and_actions": 1.0,
+        "correspondence": 1.0,
+        "tests": 5.791667
+      },
+      "active": {
+        "0": 0.578078,
+        "16": 0.710912,
+        "32": 0.873972,
+        "48": 0.956086,
+        "64": 0.98483,
+        "96": 1,
+        "discoveries": 2,
+        "outliers": 0,
+        "revisions": 0
+      },
+      "cycle": {
+        "0": 0.578078,
+        "16": 0.696098,
+        "32": 0.854146,
+        "48": 0.908012,
+        "64": 0.954226,
+        "96": 0.997323,
+        "discoveries": 1.979167,
+        "outliers": 0,
+        "revisions": 0
+      },
+      "random": {
+        "0": 0.578078,
+        "16": 0.63521,
+        "32": 0.702226,
+        "48": 0.768782,
+        "64": 0.829282,
+        "96": 0.915354,
+        "discoveries": 0.375,
+        "outliers": 0,
+        "revisions": 0
+      },
+      "rigid": {
+        "0": 0.578078,
+        "16": 0.714389,
+        "32": 0.738416,
+        "48": 0.758303,
+        "64": 0.786598,
+        "96": 0.8385,
+        "discoveries": 0,
+        "outliers": 48.3125,
+        "revisions": 0
+      },
+      "cold": {
+        "0": 0.230691,
+        "16": 0.362899,
+        "32": 0.491257,
+        "48": 0.623543,
+        "64": 0.78295,
+        "96": 1,
+        "discoveries": 2,
+        "outliers": 0,
+        "revisions": 0
+      },
+      "local_alignment": {
+        "source": 0.859375,
+        "source_and_actions": 0.822917,
+        "correspondence": 0.480283,
+        "tests": 5.791667
+      },
+      "local": {
+        "0": 0.427957,
+        "16": 0.52954,
+        "32": 0.628973,
+        "48": 0.707873,
+        "64": 0.808087,
+        "96": 1,
+        "discoveries": 2,
+        "outliers": 0,
+        "revisions": 0
+      },
+      "paired_vs_cycle": {
+        "win": 47,
+        "tie": 1,
+        "loss": 0
+      },
+      "paired_vs_random": {
+        "win": 48,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "stress": {
+    "first_seed": 8100,
+    "sets": 24,
+    "targets": 96,
+    "summary": {
+      "main_alignment": {
+        "source": 1.0,
+        "source_and_actions": 1.0,
+        "correspondence": 0.999256,
+        "tests": 5.9375
+      },
+      "active": {
+        "0": 0.480655,
+        "16": 0.559059,
+        "32": 0.602751,
+        "48": 0.614056,
+        "64": 0.610997,
+        "96": 0.629826,
+        "discoveries": 4,
+        "outliers": 2.375,
+        "revisions": 0.583333
+      },
+      "cycle": {
+        "0": 0.480655,
+        "16": 0.526331,
+        "32": 0.559121,
+        "48": 0.595145,
+        "64": 0.617136,
+        "96": 0.642578,
+        "discoveries": 3.541667,
+        "outliers": 2.916667,
+        "revisions": 1.333333
+      },
+      "random": {
+        "0": 0.480655,
+        "16": 0.512597,
+        "32": 0.535931,
+        "48": 0.575448,
+        "64": 0.599392,
+        "96": 0.649874,
+        "discoveries": 0.916667,
+        "outliers": 9.75,
+        "revisions": 3.875
+      },
+      "rigid": {
+        "0": 0.480655,
+        "16": 0.579406,
+        "32": 0.594515,
+        "48": 0.606616,
+        "64": 0.625155,
+        "96": 0.664362,
+        "discoveries": 0,
+        "outliers": 33.125,
+        "revisions": 0
+      },
+      "cold": {
+        "0": 0.2404,
+        "16": 0.336785,
+        "32": 0.428675,
+        "48": 0.516235,
+        "64": 0.588872,
+        "96": 0.636088,
+        "discoveries": 3.458333,
+        "outliers": 2.208333,
+        "revisions": 0.5
+      },
+      "paired_vs_cycle": {
+        "win": 17,
+        "tie": 0,
+        "loss": 7
+      },
+      "paired_vs_random": {
+        "win": 18,
+        "tie": 0,
+        "loss": 6
+      }
+    }
+  }
+}
