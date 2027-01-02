@@ -1,0 +1,2154 @@
+{
+  "history": [
+    {
+      "t": 1,
+      "action": "survey",
+      "x": 3051,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 2,
+      "action": "survey",
+      "x": 2503,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 3,
+      "action": "survey",
+      "x": 2736,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 4,
+      "action": "survey",
+      "x": 3612,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 5,
+      "action": "survey",
+      "x": 1418,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 6,
+      "action": "survey",
+      "x": 3761,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 7,
+      "action": "survey",
+      "x": 166,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 8,
+      "action": "survey",
+      "x": 2174,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 9,
+      "action": "survey",
+      "x": 3983,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 10,
+      "action": "survey",
+      "x": 2104,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 11,
+      "action": "survey",
+      "x": 984,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 12,
+      "action": "survey",
+      "x": 1364,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 13,
+      "action": "survey",
+      "x": 1131,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 14,
+      "action": "survey",
+      "x": 2929,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 15,
+      "action": "survey",
+      "x": 1391,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 16,
+      "action": "survey",
+      "x": 2413,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 17,
+      "action": "survey",
+      "x": 2853,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 18,
+      "action": "survey",
+      "x": 3644,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 19,
+      "action": "survey",
+      "x": 187,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 20,
+      "action": "survey",
+      "x": 3180,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 21,
+      "action": "survey",
+      "x": 1553,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 22,
+      "action": "survey",
+      "x": 1285,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 23,
+      "action": "survey",
+      "x": 1792,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 24,
+      "action": "survey",
+      "x": 3955,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [
+        [
+          5,
+          3612,
+          3644
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 25,
+      "action": "isolate",
+      "x": 1387,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [
+        [
+          8,
+          1387,
+          1131
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 26,
+      "action": "isolate",
+      "x": 3439,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 27,
+      "action": "isolate",
+      "x": 3437,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [
+        [
+          10,
+          3437,
+          2413
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 28,
+      "action": "isolate",
+      "x": 3435,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 29,
+      "action": "isolate",
+      "x": 3427,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 30,
+      "action": "isolate",
+      "x": 3443,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [
+        [
+          9,
+          3443,
+          3955
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 31,
+      "action": "isolate",
+      "x": 1564,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 32,
+      "action": "isolate",
+      "x": 1560,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [
+        [
+          2,
+          1564,
+          1560
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 33,
+      "action": "fill",
+      "x": 2713,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 34,
+      "action": "fill",
+      "x": 646,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 35,
+      "action": "fill",
+      "x": 918,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 36,
+      "action": "fill",
+      "x": 489,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 37,
+      "action": "fill",
+      "x": 90,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 38,
+      "action": "fill",
+      "x": 1097,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 39,
+      "action": "fill",
+      "x": 70,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 40,
+      "action": "fill",
+      "x": 329,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 41,
+      "action": "fill",
+      "x": 1180,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 42,
+      "action": "fill",
+      "x": 2663,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 43,
+      "action": "fill",
+      "x": 3958,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": "K003(K002(C,J),K002(K001(F,I),K))"
+    },
+    {
+      "t": 44,
+      "action": "audit",
+      "x": 694,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 45,
+      "action": "audit",
+      "x": 2995,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 46,
+      "action": "audit",
+      "x": 3572,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 47,
+      "action": "audit",
+      "x": 43,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 48,
+      "action": "retest",
+      "x": 3180,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 49,
+      "action": "audit",
+      "x": 1399,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 50,
+      "action": "audit",
+      "x": 3074,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 51,
+      "action": "audit",
+      "x": 2795,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 52,
+      "action": "audit",
+      "x": 1458,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 53,
+      "action": "audit",
+      "x": 2767,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 54,
+      "action": "retest",
+      "x": 1180,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 55,
+      "action": "audit",
+      "x": 4028,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 56,
+      "action": "audit",
+      "x": 3422,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 57,
+      "action": "audit",
+      "x": 2233,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 58,
+      "action": "audit",
+      "x": 2314,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 59,
+      "action": "audit",
+      "x": 3296,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 60,
+      "action": "retest",
+      "x": 1792,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 61,
+      "action": "audit",
+      "x": 1763,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 62,
+      "action": "audit",
+      "x": 1242,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 63,
+      "action": "audit",
+      "x": 2335,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 64,
+      "action": "audit",
+      "x": 1596,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 65,
+      "action": "audit",
+      "x": 1758,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 66,
+      "action": "retest",
+      "x": 1364,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 67,
+      "action": "audit",
+      "x": 2665,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 68,
+      "action": "audit",
+      "x": 3225,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 69,
+      "action": "audit",
+      "x": 1072,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 70,
+      "action": "audit",
+      "x": 2692,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 71,
+      "action": "audit",
+      "x": 2027,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": "f(F,I,K,J,C)"
+    },
+    {
+      "t": 72,
+      "action": "retest",
+      "x": 489,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 73,
+      "action": "isolate",
+      "x": 4075,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 74,
+      "action": "isolate",
+      "x": 4067,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 75,
+      "action": "isolate",
+      "x": 4083,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [
+        [
+          4,
+          4067,
+          4083
+        ]
+      ],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 76,
+      "action": "fill",
+      "x": 2486,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 77,
+      "action": "fill",
+      "x": 1079,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 78,
+      "action": "retest",
+      "x": 70,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 79,
+      "action": "fill",
+      "x": 2954,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 80,
+      "action": "fill",
+      "x": 1885,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 81,
+      "action": "fill",
+      "x": 1700,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 82,
+      "action": "fill",
+      "x": 1742,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 83,
+      "action": "fill",
+      "x": 2363,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 84,
+      "action": "retest",
+      "x": 90,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 85,
+      "action": "fill",
+      "x": 275,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 86,
+      "action": "fill",
+      "x": 2820,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 87,
+      "action": "fill",
+      "x": 3649,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 88,
+      "action": "fill",
+      "x": 2697,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 89,
+      "action": "fill",
+      "x": 30,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 90,
+      "action": "retest",
+      "x": 1418,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 91,
+      "action": "fill",
+      "x": 1306,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 92,
+      "action": "fill",
+      "x": 1967,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 93,
+      "action": "fill",
+      "x": 4056,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 94,
+      "action": "fill",
+      "x": 2940,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 95,
+      "action": "fill",
+      "x": 3207,
+      "predicted": 1,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 96,
+      "action": "retest",
+      "x": 3427,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 97,
+      "action": "fill",
+      "x": 202,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 98,
+      "action": "fill",
+      "x": 2646,
+      "predicted": 0,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": "K003(K008(K001(C,E),J),K002(K001(F,I),K))"
+    },
+    {
+      "t": 99,
+      "action": "audit",
+      "x": 3871,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 100,
+      "action": "audit",
+      "x": 4050,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 101,
+      "action": "audit",
+      "x": 1696,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 102,
+      "action": "retest",
+      "x": 918,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 103,
+      "action": "audit",
+      "x": 1854,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 104,
+      "action": "audit",
+      "x": 1451,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 105,
+      "action": "audit",
+      "x": 2545,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 106,
+      "action": "audit",
+      "x": 1965,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 107,
+      "action": "audit",
+      "x": 536,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 108,
+      "action": "retest",
+      "x": 2413,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 109,
+      "action": "audit",
+      "x": 2964,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 110,
+      "action": "audit",
+      "x": 1750,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 111,
+      "action": "audit",
+      "x": 2688,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 112,
+      "action": "audit",
+      "x": 1702,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 113,
+      "action": "audit",
+      "x": 1331,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 114,
+      "action": "retest",
+      "x": 3180,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 115,
+      "action": "audit",
+      "x": 3923,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 116,
+      "action": "audit",
+      "x": 1257,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 117,
+      "action": "audit",
+      "x": 2283,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 118,
+      "action": "audit",
+      "x": 1819,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 119,
+      "action": "audit",
+      "x": 2787,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 120,
+      "action": "retest",
+      "x": 646,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 121,
+      "action": "audit",
+      "x": 2090,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 122,
+      "action": "audit",
+      "x": 1996,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 123,
+      "action": "audit",
+      "x": 1868,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 124,
+      "action": "audit",
+      "x": 3468,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 125,
+      "action": "audit",
+      "x": 314,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 126,
+      "action": "retest",
+      "x": 187,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 127,
+      "action": "audit",
+      "x": 3000,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 128,
+      "action": "audit",
+      "x": 1291,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 129,
+      "action": "audit",
+      "x": 1806,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 130,
+      "action": "audit",
+      "x": 13,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 131,
+      "action": "audit",
+      "x": 3764,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 132,
+      "action": "retest",
+      "x": 166,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 133,
+      "action": "audit",
+      "x": 1921,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 134,
+      "action": "audit",
+      "x": 926,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 135,
+      "action": "audit",
+      "x": 4090,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 136,
+      "action": "audit",
+      "x": 1905,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 137,
+      "action": "audit",
+      "x": 3268,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 138,
+      "action": "retest",
+      "x": 1391,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 139,
+      "action": "audit",
+      "x": 2326,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 140,
+      "action": "audit",
+      "x": 2531,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 141,
+      "action": "audit",
+      "x": 3126,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 142,
+      "action": "audit",
+      "x": 3230,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 143,
+      "action": "audit",
+      "x": 2893,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 144,
+      "action": "retest",
+      "x": 1792,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 145,
+      "action": "audit",
+      "x": 1060,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 146,
+      "action": "audit",
+      "x": 1460,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 147,
+      "action": "audit",
+      "x": 857,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 148,
+      "action": "audit",
+      "x": 3952,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 149,
+      "action": "audit",
+      "x": 348,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 150,
+      "action": "retest",
+      "x": 646,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 151,
+      "action": "audit",
+      "x": 1586,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 152,
+      "action": "audit",
+      "x": 1753,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 153,
+      "action": "audit",
+      "x": 3094,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 154,
+      "action": "audit",
+      "x": 3557,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 155,
+      "action": "audit",
+      "x": 2264,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 156,
+      "action": "retest",
+      "x": 3439,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 157,
+      "action": "audit",
+      "x": 3118,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 158,
+      "action": "audit",
+      "x": 1900,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 159,
+      "action": "audit",
+      "x": 513,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 160,
+      "action": "audit",
+      "x": 296,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 161,
+      "action": "audit",
+      "x": 204,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 162,
+      "action": "retest",
+      "x": 1131,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 163,
+      "action": "audit",
+      "x": 1401,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 164,
+      "action": "audit",
+      "x": 2434,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 165,
+      "action": "audit",
+      "x": 995,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 166,
+      "action": "audit",
+      "x": 2152,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 167,
+      "action": "audit",
+      "x": 3931,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 168,
+      "action": "retest",
+      "x": 2503,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 169,
+      "action": "audit",
+      "x": 1130,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 170,
+      "action": "audit",
+      "x": 2234,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 171,
+      "action": "audit",
+      "x": 2498,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 172,
+      "action": "audit",
+      "x": 3085,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 173,
+      "action": "audit",
+      "x": 2841,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 174,
+      "action": "retest",
+      "x": 1180,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 175,
+      "action": "audit",
+      "x": 1533,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 176,
+      "action": "audit",
+      "x": 911,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 177,
+      "action": "audit",
+      "x": 4094,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 178,
+      "action": "audit",
+      "x": 191,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 179,
+      "action": "audit",
+      "x": 3881,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 180,
+      "action": "retest",
+      "x": 1560,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 181,
+      "action": "audit",
+      "x": 1914,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 182,
+      "action": "audit",
+      "x": 766,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 183,
+      "action": "audit",
+      "x": 865,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 184,
+      "action": "audit",
+      "x": 1307,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 185,
+      "action": "audit",
+      "x": 3683,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 186,
+      "action": "retest",
+      "x": 3958,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 187,
+      "action": "audit",
+      "x": 3234,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 188,
+      "action": "audit",
+      "x": 1725,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 189,
+      "action": "audit",
+      "x": 1812,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 190,
+      "action": "audit",
+      "x": 38,
+      "predicted": 1,
+      "observed": 1,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 191,
+      "action": "audit",
+      "x": 1917,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    },
+    {
+      "t": 192,
+      "action": "retest",
+      "x": 3427,
+      "predicted": 0,
+      "observed": 0,
+      "evidence": [],
+      "drift": false,
+      "concept": null
+    }
+  ],
+  "concepts": {
+    "K001": {
+      "k": 2,
+      "bits": 6,
+      "recipe": null
+    },
+    "K002": {
+      "k": 2,
+      "bits": 4,
+      "recipe": null
+    },
+    "K003": {
+      "k": 2,
+      "bits": 11,
+      "recipe": null
+    },
+    "K004": {
+      "k": 3,
+      "bits": 93,
+      "recipe": [
+        "K002",
+        [
+          2,
+          1
+        ],
+        "K003",
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    "K005": {
+      "k": 4,
+      "bits": 48123,
+      "recipe": [
+        "K002",
+        [
+          0,
+          1
+        ],
+        "K004",
+        [
+          -1,
+          2,
+          3
+        ]
+      ]
+    },
+    "K006": {
+      "k": 5,
+      "bits": 1869610863,
+      "recipe": [
+        "K001",
+        [
+          0,
+          1
+        ],
+        "K005",
+        [
+          -1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "K007": {
+      "k": 3,
+      "bits": 144,
+      "recipe": [
+        "K001",
+        [
+          0,
+          1
+        ],
+        "K002",
+        [
+          -1,
+          2
+        ]
+      ]
+    },
+    "K008": {
+      "k": 2,
+      "bits": 8,
+      "recipe": null
+    },
+    "K009": {
+      "k": 3,
+      "bits": 179,
+      "recipe": [
+        "K008",
+        [
+          0,
+          2
+        ],
+        "K003",
+        [
+          -1,
+          1
+        ]
+      ]
+    },
+    "K010": {
+      "k": 4,
+      "bits": 24021,
+      "recipe": [
+        "K001",
+        [
+          2,
+          3
+        ],
+        "K009",
+        [
+          -1,
+          0,
+          1
+        ]
+      ]
+    },
+    "K011": {
+      "k": 6,
+      "bits": 8029917517116829551,
+      "recipe": [
+        "K007",
+        [
+          0,
+          1,
+          2
+        ],
+        "K010",
+        [
+          -1,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "expression": "K003(K008(K001(C,E),J),K002(K001(F,I),K))",
+  "model": [
+    "K011",
+    [
+      5,
+      8,
+      10,
+      9,
+      2,
+      4
+    ]
+  ],
+  "certificates": [
+    [
+      5,
+      3612,
+      3644
+    ],
+    [
+      8,
+      1387,
+      1131
+    ],
+    [
+      10,
+      3437,
+      2413
+    ],
+    [
+      9,
+      3443,
+      3955
+    ],
+    [
+      2,
+      1564,
+      1560
+    ],
+    [
+      4,
+      4067,
+      4083
+    ]
+  ],
+  "result": {
+    "found36": 5,
+    "all36": false,
+    "exact96": false,
+    "accuracy96": 0.984375,
+    "complete96": false,
+    "causes96": 6,
+    "exact192": true
+  }
+}

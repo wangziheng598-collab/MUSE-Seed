@@ -1,0 +1,134 @@
+{
+  "composed": {
+    "n": 64,
+    "active": {
+      "found36": 4.8125,
+      "all36": 16,
+      "exact96": 50,
+      "accuracy96": 0.9917,
+      "complete96": 54,
+      "causes96": 5.89062
+    },
+    "no_net": {
+      "found36": 4.76562,
+      "all36": 17,
+      "exact96": 50,
+      "accuracy96": 0.9895,
+      "complete96": 52,
+      "causes96": 5.90625
+    },
+    "passive96": 0.92419,
+    "passive_exact96": 0,
+    "rewire": {
+      "accuracy48": 0.92285,
+      "exact48": 15,
+      "matched48": 15
+    },
+    "cold": {
+      "accuracy48": 0.8811,
+      "exact48": 0,
+      "matched48": 0
+    }
+  },
+  "unstructured": {
+    "n": 64,
+    "active": {
+      "found36": 5.4375,
+      "all36": 32,
+      "exact96": 62,
+      "accuracy96": 0.99927,
+      "complete96": 62,
+      "causes96": 6
+    },
+    "no_net": {
+      "found36": 5.4375,
+      "all36": 30,
+      "exact96": 64,
+      "accuracy96": 1.0,
+      "complete96": 64,
+      "causes96": 6
+    },
+    "passive96": 0.88794,
+    "passive_exact96": 0,
+    "rewire": {
+      "accuracy48": 0.90698,
+      "exact48": 39,
+      "matched48": 39
+    },
+    "cold": {
+      "accuracy48": 0.77808,
+      "exact48": 0,
+      "matched48": 0
+    }
+  },
+  "stream": {
+    "period": 192,
+    "detections": 8,
+    "exact": 9,
+    "stages": [
+      {
+        "stage": 1,
+        "delay": null,
+        "accuracy": 1.0,
+        "concepts": 9,
+        "rule": "K006(K005(K004(I,H),K),K002(K002(B,D),E))"
+      },
+      {
+        "stage": 2,
+        "delay": 24,
+        "accuracy": 1.0,
+        "concepts": 13,
+        "rule": "K011(K010(D,K,J),K010(F,L,G))"
+      },
+      {
+        "stage": 3,
+        "delay": 6,
+        "accuracy": 1.0,
+        "concepts": 19,
+        "rule": "K005(K005(K,K016(A,F,E)),K005(B,I))"
+      },
+      {
+        "stage": 4,
+        "delay": 6,
+        "accuracy": 1.0,
+        "concepts": 21,
+        "rule": "K006(K005(K004(A,C),E),K002(K002(I,G),B))"
+      },
+      {
+        "stage": 5,
+        "delay": 6,
+        "accuracy": 1.0,
+        "concepts": 21,
+        "rule": "K011(K010(L,G,J),K010(F,E,A))"
+      },
+      {
+        "stage": 6,
+        "delay": 6,
+        "accuracy": 1.0,
+        "concepts": 23,
+        "rule": "K005(K005(E,K016(L,C,A)),K005(G,J))"
+      },
+      {
+        "stage": 7,
+        "delay": 18,
+        "accuracy": 1.0,
+        "concepts": 25,
+        "rule": "K006(K005(K004(L,G),H),K002(K002(E,C),B))"
+      },
+      {
+        "stage": 8,
+        "delay": 12,
+        "accuracy": 1.0,
+        "concepts": 25,
+        "rule": "K011(K010(E,B,I),K010(G,A,H))"
+      },
+      {
+        "stage": 9,
+        "delay": 18,
+        "accuracy": 1.0,
+        "concepts": 29,
+        "rule": "K005(K005(C,K016(A,K,H)),K005(E,L))"
+      }
+    ]
+  }
+}
