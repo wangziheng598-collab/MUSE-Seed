@@ -1,0 +1,65 @@
+{
+  "outcomes": 1080320,
+  "errors": 0,
+  "clean": {
+    "states": 211,
+    "depth": {
+      "6": 1,
+      "7": 48,
+      "8": 150,
+      "9": 12
+    },
+    "mean": 7.819905213270142,
+    "maximum": 9,
+    "online_maximum": 9,
+    "online_mean": 7.819905213270142,
+    "inverted_errors": 200,
+    "inverted_noninvariant": 200,
+    "greedy": {
+      "unique": 159,
+      "best_correct": 183
+    },
+    "fixed_programs": [
+      "ABACAD",
+      "ABCBDA",
+      "ACBEAE",
+      "ADAECD",
+      "BDBECA",
+      "BCDCEA",
+      "CEDBAE",
+      "ADEDCB",
+      "ACDEBD"
+    ],
+    "random_mean_best": 103.02,
+    "random_mean_unique": 54.645
+  },
+  "noise": {
+    "adaptive": {
+      "9": {
+        "correct": 295,
+        "total": 422
+      },
+      "18": {
+        "correct": 418,
+        "total": 422
+      }
+    },
+    "fixed": {
+      "9": {
+        "correct": 256,
+        "total": 422
+      },
+      "18": {
+        "correct": 335,
+        "total": 422
+      }
+    },
+    "desktop": {
+      "correct": 396,
+      "wrong": 1,
+      "skipped": 25,
+      "total": 422,
+      "mean_steps": 12.755924170616113
+    }
+  }
+}

@@ -1,0 +1,2119 @@
+{
+  "tasks": 211,
+  "original": 137,
+  "reordered": 210,
+  "affected": 74,
+  "uncorrected": 0,
+  "rows": [
+    {
+      "hidden": "正常",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + AC",
+      "route": "ADCBE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + AD",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + AE",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + BA",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + BC",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + BD",
+      "route": "ADCBE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + BE",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + CA",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + CB",
+      "route": "AECDB",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + CD",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + CE",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + DA",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + DB",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + DC",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + DE",
+      "route": "ADCBE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + EA",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + EB",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + EC",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AB + ED",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + AD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + AE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + BA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + BC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + BD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AC + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + AE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + BA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + BC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + BD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AD + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + BA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + BC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + BD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "AE + ED",
+      "route": "ABCDE",
+      "original": false,
+      "reordered": false,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "实际出力不足"
+    },
+    {
+      "hidden": "BA + BC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + BD",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + DE",
+      "route": "ABCED",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BA + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + BD",
+      "route": "ABEDC",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + BE",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + CA",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + CB",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + CD",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + CE",
+      "route": "ABEDC",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + DA",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + DB",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + DC",
+      "route": "ACBDE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + DE",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + EA",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + EB",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + EC",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BC + ED",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + BE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BD + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + CA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "BE + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + CB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CA + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + CD",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + CE",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CB + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + CE",
+      "route": "ABEDC",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + DA",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + DB",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + DC",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + EA",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + EB",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + EC",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CD + ED",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + DA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + DE",
+      "route": "ABEDC",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "CE + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + DB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DA + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + DC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DB + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC + DE",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC + EA",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DC + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DE + EA",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DE + EB",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DE + EC",
+      "route": "ABCED",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "DE + ED",
+      "route": "ABDCE",
+      "original": false,
+      "reordered": true,
+      "base_loses_force": true,
+      "fixed_loses_force": false,
+      "original_feedback": "实际出力不足",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EA + EB",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EA + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EA + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EB + EC",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EB + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    },
+    {
+      "hidden": "EC + ED",
+      "route": "ABCDE",
+      "original": true,
+      "reordered": true,
+      "base_loses_force": false,
+      "fixed_loses_force": false,
+      "original_feedback": "正确交付",
+      "reordered_feedback": "正确交付"
+    }
+  ]
+}

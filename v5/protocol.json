@@ -1,0 +1,1873 @@
+{
+  "test": "ABACAD",
+  "normal": {
+    "test": "AEBCBD",
+    "normal": {
+      "test": "ABCDBE",
+      "normal": {
+        "test": "ABACEA",
+        "normal": {
+          "test": "ABADEC",
+          "normal": {
+            "test": "ABABDA",
+            "normal": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABED",
+                "normal": {
+                  "faults": []
+                },
+                "drop": {
+                  "faults": [
+                    "ED"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABED",
+                "normal": {
+                  "faults": [
+                    "DC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DC",
+                    "ED"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABED",
+                "normal": {
+                  "faults": [
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DA",
+                    "ED"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "DA",
+                  "DC"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABDE",
+            "normal": {
+              "test": "ABAEDA",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DC",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDA",
+                "normal": {
+                  "faults": [
+                    "EC",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DA",
+                    "EC"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABAEDA",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "test": "ABABEC",
+                  "normal": {
+                    "faults": [
+                      "DE"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "DE",
+                      "EC"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "DC",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDA",
+                "normal": {
+                  "faults": [
+                    "DE",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DA",
+                    "DE"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ABABCE",
+          "normal": {
+            "test": "ABDEDA",
+            "normal": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "EA",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "DC",
+                  "EA"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "EA",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DE",
+                    "EA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "DA",
+                  "EA"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABDEDA",
+            "normal": {
+              "test": "ABEADC",
+              "normal": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "CE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CE",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "CE",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CE",
+                    "DC"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "CE",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CE",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CE",
+                  "DA"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "drop": {
+        "test": "ABCDCE",
+        "normal": {
+          "test": "ABABDB",
+          "normal": {
+            "test": "ABDEDA",
+            "normal": {
+              "test": "ABACEA",
+              "normal": {
+                "test": "ABACEC",
+                "normal": {
+                  "faults": [
+                    "BE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BE",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "BE",
+                  "EA"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "BE",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BE",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "BE",
+                  "DA"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABDEDA",
+            "normal": {
+              "test": "ABABEA",
+              "normal": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "DB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DB",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABEB",
+                "normal": {
+                  "faults": [
+                    "DB",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BE",
+                    "DB"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "DB",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DB",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "DA",
+                  "DB"
+                ]
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ABCEDC",
+          "normal": {
+            "test": "ABDBEA",
+            "normal": {
+              "test": "ABADEC",
+              "normal": {
+                "test": "ABABDA",
+                "normal": {
+                  "faults": [
+                    "CD"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CD",
+                    "DA"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "CD",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CD",
+                    "DE"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDB",
+              "normal": {
+                "test": "ABABEB",
+                "normal": {
+                  "faults": [
+                    "CD",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BE",
+                    "CD"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CD",
+                  "DB"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABCD",
+            "normal": {
+              "test": "ABABCE",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "BE",
+                    "DC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "DB",
+                    "DC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "BE",
+                    "CE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CE",
+                    "DB"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABCE",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "CD",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CD",
+                    "DC"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CD",
+                  "CE"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "drop": {
+      "test": "ABAEBE",
+      "normal": {
+        "test": "ABCDAB",
+        "normal": {
+          "test": "ABABCB",
+          "normal": {
+            "test": "ACEDEA",
+            "normal": {
+              "test": "ABECDB",
+              "normal": {
+                "test": "ABACDC",
+                "normal": {
+                  "faults": [
+                    "BD"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "DC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "BD",
+                    "DB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "EC"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABACEA",
+              "normal": {
+                "test": "ABABED",
+                "normal": {
+                  "faults": [
+                    "BD",
+                    "DE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "ED"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABCE",
+                "normal": {
+                  "faults": [
+                    "BD",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "CE"
+                  ]
+                }
+              }
+            }
+          },
+          "drop": {
+            "test": "ABDCEA",
+            "normal": {
+              "test": "ABADEC",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "test": "ABABED",
+                  "normal": {
+                    "faults": [
+                      "CB"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "CB",
+                      "ED"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "CB",
+                    "DB"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "CB",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CB",
+                    "DE"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABCE",
+                "normal": {
+                  "faults": [
+                    "CB",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CB",
+                    "CE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDA",
+                "normal": {
+                  "faults": [
+                    "CB",
+                    "DC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "CB"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ABDCDA",
+          "normal": {
+            "test": "ACEDEA",
+            "normal": {
+              "test": "ABAECB",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "BC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "DB"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "CB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "EC"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABACEA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABEA",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "CE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "EA"
+                  ]
+                }
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABCA",
+            "normal": {
+              "test": "ABABCB",
+              "normal": {
+                "test": "ABABCD",
+                "normal": {
+                  "faults": [
+                    "BD",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "CD"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABCD",
+                "normal": {
+                  "faults": [
+                    "CB",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CB",
+                    "CD"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "CD"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "DC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "BD"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "drop": {
+        "test": "ABACEB",
+        "normal": {
+          "test": "BCBDBE",
+          "normal": {
+            "test": "ACDEDA",
+            "normal": {
+              "test": "ABDCEA",
+              "normal": {
+                "test": "ABABEC",
+                "normal": {
+                  "faults": [
+                    "AE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "EC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "DC"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABACDA",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABCD",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "CD"
+                  ]
+                }
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABCB",
+            "normal": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "BE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "DB"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABAE",
+                "normal": {
+                  "faults": [
+                    "BD",
+                    "BE"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "BD"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABAE",
+              "normal": {
+                "test": "ABABCA",
+                "normal": {
+                  "faults": [
+                    "BE",
+                    "CB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BC",
+                    "BE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABCA",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "CB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "BC"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "AECBCD",
+          "normal": {
+            "test": "BDBEDA",
+            "normal": {
+              "test": "ABACEA",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "test": "ABABDE",
+                  "normal": {
+                    "faults": [
+                      "EB"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "DE",
+                      "EB"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "DC",
+                    "EB"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABCE",
+                "normal": {
+                  "faults": [
+                    "EA",
+                    "EB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CE",
+                    "EB"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "test": "ABABEA",
+                  "normal": {
+                    "faults": [
+                      "EB",
+                      "ED"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "BE",
+                      "EB"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "DB",
+                    "EB"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "DA",
+                    "EB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "EB"
+                  ]
+                }
+              }
+            }
+          },
+          "drop": {
+            "test": "ABAECA",
+            "normal": {
+              "test": "ABABCA",
+              "normal": {
+                "test": "ABABCB",
+                "normal": {
+                  "faults": [
+                    "CD",
+                    "EB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CB",
+                    "EB"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "BC",
+                  "EB"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABAE",
+              "normal": {
+                "faults": [
+                  "EB",
+                  "EC"
+                ]
+              },
+              "drop": {
+                "test": "ABABCE",
+                "normal": {
+                  "faults": [
+                    "AE",
+                    "EB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AE",
+                    "CE"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "drop": {
+    "test": "ABABCB",
+    "normal": {
+      "test": "ABDACD",
+      "normal": {
+        "test": "ABABAD",
+        "normal": {
+          "test": "AEBECE",
+          "normal": {
+            "test": "ABDEDB",
+            "normal": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABEA",
+                "normal": {
+                  "faults": [
+                    "CA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CA",
+                    "EA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CA",
+                  "DC"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABDB",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "CA",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CA",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CA",
+                  "DB"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABEB",
+            "normal": {
+              "test": "ABABAE",
+              "normal": {
+                "test": "ABABCE",
+                "normal": {
+                  "faults": [
+                    "CA",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "CA",
+                    "CE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AE",
+                  "CA"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABEA",
+              "normal": {
+                "faults": [
+                  "CA",
+                  "EB"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "BE",
+                  "CA"
+                ]
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "AEBECA",
+          "normal": {
+            "test": "ABCEDB",
+            "normal": {
+              "test": "ABCDEA",
+              "normal": {
+                "test": "ABABDC",
+                "normal": {
+                  "faults": [
+                    "AD"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "DC"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "AD",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "DE"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABABCE",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "AD",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "DB"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AD",
+                  "CE"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABEB",
+            "normal": {
+              "test": "ABABAE",
+              "normal": {
+                "test": "ABABCA",
+                "normal": {
+                  "faults": [
+                    "AD",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "CA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AD",
+                  "AE"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABEA",
+              "normal": {
+                "faults": [
+                  "AD",
+                  "EB"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AD",
+                  "BE"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "drop": {
+        "test": "ADAECA",
+        "normal": {
+          "test": "BDBEDC",
+          "normal": {
+            "test": "ABCDEA",
+            "normal": {
+              "test": "ABABCE",
+              "normal": {
+                "test": "ABABEB",
+                "normal": {
+                  "faults": [
+                    "AC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AC",
+                    "EB"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "CE"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABCD",
+              "normal": {
+                "test": "ABABDE",
+                "normal": {
+                  "faults": [
+                    "AC",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AC",
+                    "DE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "CD"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABABDB",
+            "normal": {
+              "test": "ABABDC",
+              "normal": {
+                "test": "ABABEA",
+                "normal": {
+                  "faults": [
+                    "AC",
+                    "ED"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AC",
+                    "BE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "DC"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABDA",
+              "normal": {
+                "faults": [
+                  "AC",
+                  "DB"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "BD"
+                ]
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ABABAC",
+          "normal": {
+            "test": "ABABAD",
+            "normal": {
+              "test": "ABABCD",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "CA",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BD",
+                    "CA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "CA",
+                  "CD"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABCD",
+              "normal": {
+                "test": "ABABDB",
+                "normal": {
+                  "faults": [
+                    "AD",
+                    "DA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "BD"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AD",
+                  "CD"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABADAB",
+            "normal": {
+              "test": "ABABAE",
+              "normal": {
+                "test": "ABABCA",
+                "normal": {
+                  "faults": [
+                    "AC",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AC",
+                    "CA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "AE"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABAD",
+              "normal": {
+                "faults": [
+                  "AC",
+                  "DA"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "AD"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "drop": {
+      "test": "ABDABD",
+      "normal": {
+        "test": "ACADBC",
+        "normal": {
+          "test": "AEBECB",
+          "normal": {
+            "test": "ABCDCE",
+            "normal": {
+              "test": "ABCDEA",
+              "normal": {
+                "test": "ABCAED",
+                "normal": {
+                  "faults": [
+                    "BA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BA",
+                    "ED"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ABCADE",
+                "normal": {
+                  "faults": [
+                    "BA",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BA",
+                    "DE"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ABCACD",
+              "normal": {
+                "test": "ABCACE",
+                "normal": {
+                  "faults": [
+                    "BA",
+                    "DC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BA",
+                    "CE"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "BA",
+                  "CD"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABCAEB",
+            "normal": {
+              "test": "ABCABE",
+              "normal": {
+                "test": "ABCACB",
+                "normal": {
+                  "faults": [
+                    "BA",
+                    "EC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "BA",
+                    "CB"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "BA",
+                  "BE"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABCAEA",
+              "normal": {
+                "faults": [
+                  "BA",
+                  "EB"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AE",
+                  "BA"
+                ]
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ABABAB",
+          "normal": {
+            "test": "ABABCD",
+            "normal": {
+              "test": "ABABAC",
+              "normal": {
+                "test": "ABABAD",
+                "normal": {
+                  "faults": [
+                    "CA",
+                    "CB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "CB"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "CB"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABABAC",
+              "normal": {
+                "test": "ABABAD",
+                "normal": {
+                  "faults": [
+                    "BC",
+                    "CA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "BC"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "BC"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ABCABC",
+            "normal": {
+              "test": "ABCACA",
+              "normal": {
+                "test": "ABCADA",
+                "normal": {
+                  "faults": [
+                    "BA",
+                    "DB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AD",
+                    "BA"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AC",
+                  "BA"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ABCBCB",
+              "normal": {
+                "faults": [
+                  "BA",
+                  "CA"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "BA",
+                  "BC"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "drop": {
+        "test": "ACADBA",
+        "normal": {
+          "test": "AEBCBD",
+          "normal": {
+            "test": "BECDCE",
+            "normal": {
+              "test": "ACADEA",
+              "normal": {
+                "test": "ACACDA",
+                "normal": {
+                  "test": "ACACED",
+                  "normal": {
+                    "faults": [
+                      "AB"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "AB",
+                      "ED"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "AB",
+                    "DA"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ACACDE",
+                "normal": {
+                  "faults": [
+                    "AB",
+                    "EA"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AB",
+                    "DE"
+                  ]
+                }
+              }
+            },
+            "drop": {
+              "test": "ACACDC",
+              "normal": {
+                "test": "ACACBE",
+                "normal": {
+                  "test": "ACACEA",
+                  "normal": {
+                    "faults": [
+                      "AB",
+                      "EC"
+                    ]
+                  },
+                  "drop": {
+                    "faults": [
+                      "AB",
+                      "CE"
+                    ]
+                  }
+                },
+                "drop": {
+                  "faults": [
+                    "AB",
+                    "BE"
+                  ]
+                }
+              },
+              "drop": {
+                "test": "ACACDA",
+                "normal": {
+                  "faults": [
+                    "AB",
+                    "DC"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AB",
+                    "CD"
+                  ]
+                }
+              }
+            }
+          },
+          "drop": {
+            "test": "ACACBC",
+            "normal": {
+              "test": "ACACAE",
+              "normal": {
+                "test": "ACACBD",
+                "normal": {
+                  "faults": [
+                    "AB",
+                    "EB"
+                  ]
+                },
+                "drop": {
+                  "faults": [
+                    "AB",
+                    "BD"
+                  ]
+                }
+              },
+              "drop": {
+                "faults": [
+                  "AB",
+                  "AE"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ACACBA",
+              "normal": {
+                "faults": [
+                  "AB",
+                  "BC"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AB",
+                  "CB"
+                ]
+              }
+            }
+          }
+        },
+        "drop": {
+          "test": "ACACAD",
+          "normal": {
+            "test": "ABCABC",
+            "normal": {
+              "test": "ABCABD",
+              "normal": {
+                "faults": [
+                  "BA",
+                  "DA"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "BA",
+                  "BD"
+                ]
+              }
+            },
+            "drop": {
+              "test": "ACACBA",
+              "normal": {
+                "faults": [
+                  "AB",
+                  "DB"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AB",
+                  "BA"
+                ]
+              }
+            }
+          },
+          "drop": {
+            "test": "ACACAC",
+            "normal": {
+              "faults": [
+                "AB",
+                "AD"
+              ]
+            },
+            "drop": {
+              "test": "ACBACB",
+              "normal": {
+                "faults": [
+                  "AB",
+                  "CA"
+                ]
+              },
+              "drop": {
+                "faults": [
+                  "AB",
+                  "AC"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
